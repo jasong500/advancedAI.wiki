@@ -1,0 +1,2 @@
+This wiki simply contains a link to my google website with explanations and my thoughts on each of the AI projects I worked on that are in this repo!
+https://sites.google.com/view/jasong500-obj-avoid/obstacle-avoidance
